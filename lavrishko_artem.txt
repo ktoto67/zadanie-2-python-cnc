@@ -1,0 +1,3 @@
+Meno: Artem Lavrishko
+Zadanie: Zadanie 2 - Python
+GitHub repozitar: [DOPLNIŤ PO NAHRATÍ NA GITHUB]
