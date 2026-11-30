@@ -2,8 +2,8 @@
 
 Desktopová aplikácia v jazyku Python (`Tkinter` + `Matplotlib` + `NumPy`) s dizajnom inšpirovaným teplým technickým výkresom (*Warm Drafting Paper & Burnt Copper / Deep Petrol*), vytvorená podľa požiadaviek **Zadanie 2 – Python** a vzorcov z aplikácie Mendix pre **Artema Lavrishka**.
 
-- **GitHub repozitár**: *[DOPLNIŤ PO NAHRATÍ NA GITHUB]*
-- **Samostatný `.exe` súbor (bez Pythonu)**: `dist/Artem_Lavrishko_Zadanie2.exe`
+- **GitHub repozitár**: https://github.com/ktoto67/zadanie-2-python-cnc
+- **Priame stiahnutie `.exe` (bez Pythonu)**: https://github.com/ktoto67/zadanie-2-python-cnc/raw/main/dist/Artem_Lavrishko_Zadanie2.exe
 
 ## Implementované vzorce z Mendixu
 
@@ -28,7 +28,7 @@ Desktopová aplikácia v jazyku Python (`Tkinter` + `Matplotlib` + `NumPy`) s di
 3. **Výpočet** – Nad celým poľom vstupných hodnôt sa vypočíta vybraný vzorec z Mendixu (`vf` alebo `Mk`) s okamžitým prepočtom po úprave parametrov alebo výbere predvoľby frézy/pohonu.
 4. **Graf a GUI** – Porovnávací graf v `Matplotlib` vykresľuje pôvodné aj vypočítané hodnoty v jednom grafe (3 režimy: `Porovnanie (Čiary)`, `Stĺpce + Krivka`, `Závislosť f(n) + Porovnanie`; prepínateľné `Dve osi Y`, `Normalizovať (%)`, `Kĺzavý priemer (MA-5)`, `Zobraziť limit` a zvýraznenie bodov po kliknutí v tabuľke). Grafické rozhranie v `Tkinter` obsahuje tlačidlá, vstupné polia, popisy, interaktívnu tabuľku s filtrami a kartu na výpočet vzorca pre ľubovoľné číslo s možnosťou `+ Pridať do poľa`.
 5. **Kompilácia** – Aplikácia sa kompiluje cez `PyInstaller` do samostatného spustiteľného súboru `dist\Artem_Lavrishko_Zadanie2.exe`, ktorý funguje aj na počítači bez nainštalovaného Pythonu.
-6. **Odovzdanie a obhajoba** – Projekt je pripravený ako samostatný lokálny Git repozitár na nahratie na GitHub a následné doplnenie odkazu do súboru `lavrishko_artem.txt` pre Moodle.
+6. **Odovzdanie a obhajoba** – Projekt je nahraný na GitHub (https://github.com/ktoto67/zadanie-2-python-cnc) a odkaz na repozitár je uložený v súbore `lavrishko_artem.txt` pre Moodle.
 
 ## Rozšírená funkcionalita navyše
 
@@ -51,13 +51,15 @@ Desktopová aplikácia v jazyku Python (`Tkinter` + `Matplotlib` + `NumPy`) s di
 ## Spustenie zo zdrojového kódu
 
 ```powershell
-..\.venv\Scripts\python.exe main.py
+python -m venv .venv
+.\.venv\Scripts\pip.exe install -r requirements.txt
+.\.venv\Scripts\python.exe main.py
 ```
 
 ## Spustenie testov
 
 ```powershell
-..\.venv\Scripts\python.exe -m unittest test_studio.py -v
+.\.venv\Scripts\python.exe -m unittest test_studio.py -v
 ```
 
 ## Kompilácia `.exe` súboru
